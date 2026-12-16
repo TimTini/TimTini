@@ -1,39 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" role="img" aria-labelledby="title desc">
-  <title id="title">Lượng token Cursor theo tháng năm 2026</title>
-  <desc id="desc">Tháng 10 cao nhất, tiếp theo là tháng 7. Hai cột sọc là tháng chưa đủ dữ liệu. Đơn vị triệu token.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+  <title id="title">Token Cursor theo tháng năm 2026</title>
+  <desc id="desc">Tháng 10 cao nhất với 2,40 tỷ token, tiếp theo là tháng 7. Dấu chấm ở tháng 4 và tháng 12 cho biết dữ liệu chỉ bao phủ một phần tháng.</desc>
   <defs>
-    <linearGradient id="fill" x2="0" y2="1">
-      <stop stop-color="#63dece"/><stop offset="1" stop-color="#258884"/>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#79efc7"/><stop offset="1" stop-color="#268774"/>
     </linearGradient>
-    <pattern id="stripe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-      <rect width="7" height="7" fill="#233749"/><path d="M0 0V7" stroke="#9bb8ce" stroke-width="4"/>
+    <linearGradient id="peak" x2="0" y2="1">
+      <stop stop-color="#ffe396"/><stop offset="1" stop-color="#e79740"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#273134"/>
+    </pattern>
+    <pattern id="cuts" width="72" height="10" y="250" patternUnits="userSpaceOnUse">
+      <rect width="72" height="3" fill="#11191c"/>
     </pattern>
   </defs>
-  <rect width="760" height="308" rx="16" fill="#101e2c"/>
-  <g font-family="Segoe UI, Arial, sans-serif" fill="#eef6fc">
-    <text x="28" y="38" font-size="21" font-weight="600">Cursor · triệu token</text>
-    <rect x="489" y="24" width="16" height="16" rx="3" fill="url(#stripe)"/>
-    <text x="516" y="38" font-size="17" fill="#c1d3e4">Tháng chưa đủ dữ liệu</text>
-    <path d="M26 266H734" stroke="#304456"/>
-    <g text-anchor="middle" font-size="17">
-      <rect x="45" y="265.76" width="46" height="0.24" rx="0.12" fill="url(#stripe)"/>
-      <text x="68" y="254.76">3</text><text x="68" y="291" fill="#b7c9da">T4</text>
-      <rect x="123" y="213.15" width="46" height="52.85" rx="6.00" fill="url(#fill)"/>
-      <text x="146" y="202.15">661</text><text x="146" y="291" fill="#b7c9da">T5</text>
-      <rect x="201" y="205.50" width="46" height="60.50" rx="6.00" fill="url(#fill)"/>
-      <text x="224" y="194.50">756</text><text x="224" y="291" fill="#b7c9da">T6</text>
-      <rect x="279" y="100.19" width="46" height="165.81" rx="6.00" fill="url(#fill)"/>
-      <text x="302" y="89.19">2.073</text><text x="302" y="291" fill="#b7c9da">T7</text>
-      <rect x="357" y="177.70" width="46" height="88.30" rx="6.00" fill="url(#fill)"/>
-      <text x="380" y="166.70">1.104</text><text x="380" y="291" fill="#b7c9da">T8</text>
-      <rect x="435" y="144.02" width="46" height="121.98" rx="6.00" fill="url(#fill)"/>
-      <text x="458" y="133.02">1.525</text><text x="458" y="291" fill="#b7c9da">T9</text>
-      <rect x="513" y="73.89" width="46" height="192.11" rx="6.00" fill="url(#fill)"/>
-      <text x="536" y="62.89">2.401</text><text x="536" y="291" fill="#b7c9da">T10</text>
-      <rect x="591" y="161.93" width="46" height="104.07" rx="6.00" fill="url(#fill)"/>
-      <text x="614" y="150.93">1.301</text><text x="614" y="291" fill="#b7c9da">T11</text>
-      <rect x="669" y="172.16" width="46" height="93.84" rx="6.00" fill="url(#stripe)"/>
-      <text x="692" y="161.16">1.173</text><text x="692" y="291" fill="#b7c9da">T12</text>
+  <rect width="720" height="320" rx="20" fill="#11191c"/>
+  <rect x="32" y="80" width="656" height="170" fill="url(#dots)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="32" y="45" fill="#f1f6f7" font-size="26" font-weight="600">Token theo tháng</text>
+    <circle cx="40" cy="71" r="4" fill="#b4c8d2"/>
+    <text x="54" y="77" fill="#b4c8d2" font-size="18">Tháng chưa đủ dữ liệu</text>
+    <g text-anchor="middle">
+      <rect x="448" y="25" width="112" height="38" rx="19" fill="#392e1f"/>
+      <text x="504" y="51" font-size="22" font-weight="600" fill="#ffdb88">2,40 tỷ</text>
+      <path d="M504 63V75" stroke="#ffdb88" stroke-dasharray="2 3"/>
+    </g>
+    <g id="bars">
+      <rect x="51" y="249.789" width="42" height="0.211" rx="4" fill="#97afbd"/>
+      <rect x="123" y="203.236" width="42" height="46.764" rx="4" fill="url(#mint)"/>
+      <rect x="195" y="196.460" width="42" height="53.540" rx="4" fill="url(#mint)"/>
+      <rect x="267" y="103.274" width="42" height="146.726" rx="4" fill="url(#mint)"/>
+      <rect x="339" y="171.860" width="42" height="78.140" rx="4" fill="url(#mint)"/>
+      <rect x="411" y="142.062" width="42" height="107.938" rx="4" fill="url(#mint)"/>
+      <rect x="483" y="80.000" width="42" height="170.000" rx="4" fill="url(#peak)"/>
+      <rect x="555" y="157.909" width="42" height="92.091" rx="4" fill="url(#mint)"/>
+      <rect x="627" y="166.961" width="42" height="83.039" rx="4" fill="#97afbd"/>
+    </g>
+    <rect x="40" y="80" width="640" height="170" fill="url(#cuts)"/>
+    <path d="M32 251H688" stroke="#445359"/>
+    <g text-anchor="middle" font-size="21" fill="#d1dde0">
+      <text x="72" y="285">T4</text>
+      <text x="144" y="285">T5</text>
+      <text x="216" y="285">T6</text>
+      <text x="288" y="285">T7</text>
+      <text x="360" y="285">T8</text>
+      <text x="432" y="285">T9</text>
+      <text x="504" y="285" fill="#ffdb88" font-weight="700">T10</text>
+      <text x="576" y="285">T11</text>
+      <text x="648" y="285">T12</text>
+    </g>
+    <g fill="#b4c8d2">
+      <circle cx="72" cy="251" r="4"/><circle cx="648" cy="251" r="4"/>
     </g>
   </g>
 </svg>
