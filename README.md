@@ -1,15 +1,15 @@
-## Thống kê token AI
+## Một năm dùng AI · 2026
 
-**5.886.354.646 token** từ dữ liệu Cursor truy xuất được đến ngày 16/12/2026 (UTC+7).
+![Lượng token Cursor theo tháng. Tháng 7 cao nhất, sau đó tăng dần từ tháng 8 đến tháng 11. Tháng 4 và 12 chỉ có dữ liệu một phần.](usage.svg)
 
-| Dịch vụ | Tài khoản đã lưu | Tài khoản có số liệu token |
-| :--- | ---: | ---: |
-| Cursor | 2 | 1 |
-| ChatGPT / Codex | 4 | 0 |
+Từ tháng 8 đến tháng 11, lượng token ghi nhận tăng đều qua từng tháng. Khoảng **92%** tổng số token đến từ việc đọc lại dữ liệu trong cache.
 
-Tổng hiện chỉ gồm 1 tài khoản Cursor. API ChatGPT / Codex trả về hạn mức nhưng thiếu số token đã dùng. Các tài khoản thiếu dữ liệu được loại khỏi tổng.
+<details>
+<summary>Xem tổng, số liệu từng tháng và phạm vi thống kê</summary>
 
-### Theo năm và tháng
+**5.886.354.646 token** · Cập nhật ngày 16/12/2026 (UTC+7).
+
+Số liệu lấy được từ 1 trong 2 tài khoản Cursor. Cả 4 tài khoản ChatGPT / Codex chỉ trả về hạn mức nên chưa được tính vào tổng.
 
 | Kỳ | Đầu vào | Đầu ra | Đọc cache | Ghi cache | Tổng token |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -24,4 +24,6 @@ Tổng hiện chỉ gồm 1 tài khoản Cursor. API ChatGPT / Codex trả về 
 | 2026-05 | 41.245.744 | 4.867.079 | 611.327.274 | 3.138.984 | **660.579.081** |
 | 2026-04 | 212.160 | 19.730 | 2.741.888 | 0 | **2.973.778** |
 
-Tổng token gồm cả lượt đọc và ghi cache. Lịch sử Cursor trả về từ 30/04 đến 15/12/2026. Trong 7.779 sự kiện, 7.585 có số token và 194 không có số đếm. Tháng 4 và tháng 12 chỉ có dữ liệu một phần.
+Tổng token gồm cả lượt đọc và ghi cache. Lịch sử Cursor truy xuất được từ 30/04 đến 15/12/2026. Trong 7.779 sự kiện, 7.585 sự kiện có số token và 194 sự kiện không có số đếm. Tháng 4 và tháng 12 chỉ có dữ liệu một phần.
+
+</details>
