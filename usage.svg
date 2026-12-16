@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
-  <title id="title">Token Cursor theo tháng năm 2026</title>
-  <desc id="desc">Tháng 10 cao nhất với 2,40 tỷ token, tiếp theo là tháng 7. Dấu chấm ở tháng 4 và tháng 12 cho biết dữ liệu chỉ bao phủ một phần tháng.</desc>
+  <title id="title">Thống kê token theo tháng năm 2026</title>
+  <desc id="desc">Tháng 10 cao nhất với 9,80 tỷ token, tiếp theo là tháng 11. Dấu chấm ở tháng 4 và tháng 12 cho biết dữ liệu chỉ bao phủ một phần tháng.</desc>
   <defs>
     <linearGradient id="mint" x2="0" y2="1">
       <stop stop-color="#79efc7"/><stop offset="1" stop-color="#268774"/>
@@ -23,19 +23,19 @@
     <text x="54" y="77" fill="#b4c8d2" font-size="18">Tháng chưa đủ dữ liệu</text>
     <g text-anchor="middle">
       <rect x="448" y="25" width="112" height="38" rx="19" fill="#392e1f"/>
-      <text x="504" y="51" font-size="22" font-weight="600" fill="#ffdb88">2,40 tỷ</text>
+      <text x="504" y="51" font-size="22" font-weight="600" fill="#ffdb88">9,80 tỷ</text>
       <path d="M504 63V75" stroke="#ffdb88" stroke-dasharray="2 3"/>
     </g>
     <g id="bars">
-      <rect x="51" y="249.789" width="42" height="0.211" rx="4" fill="#97afbd"/>
-      <rect x="123" y="203.236" width="42" height="46.764" rx="4" fill="url(#mint)"/>
-      <rect x="195" y="196.460" width="42" height="53.540" rx="4" fill="url(#mint)"/>
-      <rect x="267" y="103.274" width="42" height="146.726" rx="4" fill="url(#mint)"/>
-      <rect x="339" y="171.860" width="42" height="78.140" rx="4" fill="url(#mint)"/>
-      <rect x="411" y="142.062" width="42" height="107.938" rx="4" fill="url(#mint)"/>
+      <rect x="51" y="249.948" width="42" height="0.052" rx="4" fill="#97afbd"/>
+      <rect x="123" y="238.538" width="42" height="11.462" rx="4" fill="url(#mint)"/>
+      <rect x="195" y="236.877" width="42" height="13.123" rx="4" fill="url(#mint)"/>
+      <rect x="267" y="214.036" width="42" height="35.964" rx="4" fill="url(#mint)"/>
+      <rect x="339" y="230.847" width="42" height="19.153" rx="4" fill="url(#mint)"/>
+      <rect x="411" y="219.222" width="42" height="30.778" rx="4" fill="url(#mint)"/>
       <rect x="483" y="80.000" width="42" height="170.000" rx="4" fill="url(#peak)"/>
-      <rect x="555" y="157.909" width="42" height="92.091" rx="4" fill="url(#mint)"/>
-      <rect x="627" y="166.961" width="42" height="83.039" rx="4" fill="#97afbd"/>
+      <rect x="555" y="85.296" width="42" height="164.704" rx="4" fill="url(#mint)"/>
+      <rect x="627" y="116.575" width="42" height="133.425" rx="4" fill="#97afbd"/>
     </g>
     <rect x="40" y="80" width="640" height="170" fill="url(#cuts)"/>
     <path d="M32 251H688" stroke="#445359"/>
