@@ -9,7 +9,7 @@ Từ tháng 8 đến tháng 11, lượng token ghi nhận tăng đều qua từn
 
 **5.886.354.646 token** · Cập nhật ngày 16/12/2026 (UTC+7).
 
-Số liệu lấy được từ 1 trong 2 tài khoản Cursor. Cả 4 tài khoản ChatGPT / Codex chỉ trả về hạn mức nên chưa được tính vào tổng.
+Tổng chỉ gồm dữ liệu Cursor truy xuất được. ChatGPT / Codex chỉ trả về hạn mức nên chưa được tính vào tổng.
 
 | Kỳ | Đầu vào | Đầu ra | Đọc cache | Ghi cache | Tổng token |
 | :--- | ---: | ---: | ---: | ---: | ---: |
