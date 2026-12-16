@@ -1,4 +1,4 @@
-## Hoạt động trên Cursor · 2026
+## Mức sử dụng token trên Cursor · 2026
 
 ![Lượng token Cursor theo tháng năm 2026. Tháng 10 cao nhất, tiếp theo là tháng 7. Tháng 4 và tháng 12 chỉ có dữ liệu một phần.](usage.svg)
 
